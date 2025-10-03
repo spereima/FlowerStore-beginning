@@ -1,34 +1,18 @@
 package ua.ucu.apps;
 
-public abstract class Flower {
-    int sepalLength;
-    String color;
-    int price;
+public class Flower {
+    private double sepalLength;
+    private FlowerColor color;
+    private double price;
 
-    public Flower(int sepalLength, String color, int price) {
-        this.sepalLength = sepalLength;
-        this.color = color;
-        this.price = price;
-    }
-    
-    public int getSepalLength() {
+    public double getSepalLength() {
         return sepalLength;
     }
-    public void setSepalLength(int sepalLength) {
-        this.sepalLength = sepalLength;
-    }
-    public String getColor() {
+    public FlowerColor getColor() {
         return color;
     }
-    public void setColor(String color) {
-        this.color = color;
-    }
-    public int getPrice() {
+    public double getPrice() {
         return price;
     }
-    public void setPrice(int price) {
-        this.price = price;
-    }
-
     
 }

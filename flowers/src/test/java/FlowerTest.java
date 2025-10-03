@@ -1,4 +1,4 @@
-package flower.store;
+import ua.ucu.apps.*;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
