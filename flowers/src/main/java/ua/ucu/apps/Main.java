@@ -2,6 +2,8 @@ package ua.ucu.apps;
 
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Hello world!");
+        Store store = new Store();
+
+        Rose rose = new Rose()
     }
 }
