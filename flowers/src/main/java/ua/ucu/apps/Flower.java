@@ -14,5 +14,13 @@ public class Flower {
     public double getPrice() {
         return price;
     }
+
+    public void setPrice(double price) {
+        this.price = price;
+    }
+
+    public void setColor(FlowerColor color) {
+        this.color = color;
+    }
     
 }
