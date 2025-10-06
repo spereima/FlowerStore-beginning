@@ -14,7 +14,7 @@ public class FlowerBucket {
         flowerpacks.add(flowerpack);
     }
 
-    public double price(){
+    public double getPrice(){
         double total = 0;
         for(FlowerPack flowerpack : flowerpacks){
             total += flowerpack.getPrice();
