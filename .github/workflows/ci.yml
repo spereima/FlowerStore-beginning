@@ -21,7 +21,7 @@ jobs:
         distribution: 'temurin'
 
     - name: Build with Maven
-      run: mvn clean compile
+      run: mvn -f flowers/pom.xml clean compile
 
     - name: Run tests
-      run: mvn test
+      run: mvn -f flowers/pom.xml test
