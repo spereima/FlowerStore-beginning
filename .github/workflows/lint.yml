@@ -25,5 +25,5 @@ jobs:
           VALIDATE_JAVA: true
           VALIDATE_CHECKSTYLE: true
 
-          LINTER_RULES_PATH: /
+          LINTER_RULES_PATH: /flowers
           JAVA_FILE_NAME: checkstyle.xml
