@@ -1,10 +1,11 @@
-package flower.store;
-
+import java.util.Random;
+import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
-import org.junit.jupiter.api.Assertions;
-
-import java.util.Random;
+import ua.ucu.apps.Flower;
+import ua.ucu.apps.FlowerBucket;
+import ua.ucu.apps.FlowerPack;
+import ua.ucu.apps.Rose;
 
 public class FlowerBucketTest {
     private static final Random RANDOM_GENERATOR = new Random();
