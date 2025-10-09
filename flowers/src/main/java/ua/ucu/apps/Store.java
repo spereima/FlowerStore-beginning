@@ -13,17 +13,17 @@ public class Store {
     public void addFlower(Flower flower) {
         flowers.add(flower);
     }
-    
+
     public List<Flower> search(Flower searchFlower) {
         List<Flower> result = new ArrayList<>();
 
         for (Flower flower : flowers) {
 
-            if (searchFlower.getColor() != null && searchFlower.getColor() != flower.getColor()) {
+            if (searchFlower.getType() != null && searchFlower.getType() != flower.getType()) {
                 continue;
             }
 
-            if (searchFlower.getSepalLength() != 0 && searchFlower.getSepalLength() != flower.getSepalLength()) {
+            if (searchFlower.getColor() != null && searchFlower.getColor() != flower.getColor()) {
                 continue;
             }
 
