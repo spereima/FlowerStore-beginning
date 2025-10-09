@@ -6,6 +6,9 @@ public class Flower {
     private double price;
     private FlowerType type;
 
+    public Flower(){
+    }
+
     public Flower(FlowerType type, double price, FlowerColor color) {
         this.type = type;
         this.price = price;
@@ -14,8 +17,8 @@ public class Flower {
     public double getSepalLength() {
         return sepalLength;
     }
-    public FlowerColor getColor() {
-        return color;
+    public String getColor() {
+        return color.toString();
     }
     public double getPrice() {
         return price;

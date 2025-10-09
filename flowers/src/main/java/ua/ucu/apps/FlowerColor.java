@@ -9,7 +9,8 @@ public enum FlowerColor {
         this.code = code;
     }
 
-    public String ToString() {
+    @Override
+    public String toString() {
         return code;
     }
 }

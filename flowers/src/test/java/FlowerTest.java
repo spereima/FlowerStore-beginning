@@ -1,8 +1,11 @@
 import java.util.Random;
+
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
-import ua.ucu.apps.*;
+
+import ua.ucu.apps.Flower;
+import ua.ucu.apps.FlowerColor;
 
 public class FlowerTest {
     private static final Random RANDOM_GENERATOR = new Random();
@@ -29,7 +32,10 @@ public class FlowerTest {
     }
 
     @Test
-    public FlowerColor testGetColor(){
-        return flower.getColor();
+    public void testChangeColor(){
+        flower.setColor(FlowerColor.WHITE);
+        String start = flower.getColor();
+        flower.setColor(FlowerColor.PINK);
+        Assertions.assertNotEquals(start, flower.getColor());
     }
 }

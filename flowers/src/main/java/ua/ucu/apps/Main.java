@@ -10,13 +10,17 @@ public class Main {
         Flower chamomile = new Flower(FlowerType.CHAMOMILE, 3, FlowerColor.WHITE);
         Flower tulip = new Flower(FlowerType.TULIP, 8, FlowerColor.PINK);
 
+        store.addFlower(rose);
+        store.addFlower(chamomile);
+        store.addFlower(tulip);
+
         Flower searchFlower = new Flower(FlowerType.ROSE, 0, FlowerColor.RED);
 
         List<Flower> result = store.search(searchFlower);
 
-        System.out.println("Знайдені квіти:");
+        System.out.println("Found flowers;");
         for (Flower f : result) {
-            System.out.println("Колір: " + f.getColor() + ", Ціна: " + f.getPrice());
+            System.out.println("Color: " + f.getColor() + ", Price: " + f.getPrice());
         }
     }
 }
